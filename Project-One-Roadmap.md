@@ -9,7 +9,7 @@
 **Summary: Project attractiveness/health based on scoring**
 1. Aimed at increasing project participation
 
-## Quarter 2 2019
+## Quarter 3 2019
 ### Recruit
 **Summary: Maintainer oriented contributor engagement tool**
 1. Maintainers are busy!  Make it powerful and efficient.

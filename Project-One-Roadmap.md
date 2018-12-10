@@ -20,5 +20,6 @@
 1. Aimed at understanding whether stakeholder/community satisfaction</strong> is growing.
 
 ## Notes: 
+* Content subject to grooming
 * https://beerliftersassociation.github.io/Project-One-Product-Design
 * https://github.com/BeerLiftersAssociation/design/issues/2
